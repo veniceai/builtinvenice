@@ -1,0 +1,16 @@
+title: Venice Atlas
+description: Independent guide to AI models and inference endpoints available through Venice AI, with pricing, capabilities, and benchmark evidence from LLM Stats.
+type: Website
+url: https://veniceatlas.dev
+tags:
+  - Models
+  - Developer Tools
+  - Research
+category: ecosystem
+submittedBy: ec-dev0
+socials:
+  - kind: github
+    url: https://github.com/ec-dev0
+  - kind: website
+    url: https://veniceatlas.dev
+thumbnail: https://veniceatlas.dev/og-default.png
