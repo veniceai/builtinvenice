@@ -1,0 +1,18 @@
+title: ZChat
+description: "Open-source Android messenger with a Zcash wallet. Its AI tab runs on Venice text and image models, paid with shielded ZEC: no email, card or AI account. Prompts pass through ZChat's server to Venice."
+type: Website
+url: https://zsend.xyz
+tags:
+  - Open Source
+  - Privacy
+  - Multimodal
+category: powered-by
+thumbnail: https://zsend.xyz/x-cover.jpg
+submittedBy: decentrathai
+socials:
+  - kind: x
+    url: https://x.com/zchat_app
+  - kind: github
+    url: https://github.com/decentrathai/zchat-android
+  - kind: website
+    url: https://zsend.xyz
