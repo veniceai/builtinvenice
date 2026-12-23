@@ -1,0 +1,19 @@
+title: Alter Zero
+description: RAM and CPU efficient terminal agent harness for coding, cybersecurity, and automation.
+type: GitHub Repo
+url: https://github.com/linuztx/alter-zero
+tags:
+  - Agent
+  - CLI
+  - Developer Tools
+  - Open Source
+category: powered-by
+owner: linuztx
+repo: alter-zero
+language: Rust
+submittedBy: linuztx
+socials:
+  - kind: x
+    url: https://x.com/linuztx
+  - kind: youtube
+    url: https://www.youtube.com/@Linuztx
