@@ -1,0 +1,17 @@
+title: Super Seeder
+description: "Built by heavy Venice users, Super Seeder adds an optional yield to DIEM: holders sell daily inference credit to AntSeed buyers. Revenue settles on Base into $VVV; SEED stakers share revenue, LP fees and $ANTS."
+type: Website
+url: https://super-seeder.com
+tags:
+  - Inference
+  - Marketplace
+  - DIEM
+  - AntSeed
+category: ecosystem
+thumbnail: https://super-seeder.com/assets/og/og-home.png
+submittedBy: Super_Seeder
+socials:
+  - kind: x
+    url: https://x.com/Super_Seeder
+  - kind: github
+    url: https://github.com/super-seeder
