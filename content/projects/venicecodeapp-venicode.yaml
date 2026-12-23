@@ -1,0 +1,21 @@
+title: venicode
+description: Independent, open-source coding agent for the terminal and desktop. Uses the Venice API with your own key, shows the privacy level of the model in use, and asks before making changes.
+type: GitHub Repo
+url: https://github.com/Venicecodeapp/venicode
+tags:
+  - Agent
+  - Developer Tools
+  - Privacy
+  - Open Source
+category: powered-by
+owner: Venicecodeapp
+repo: venicode
+language: TypeScript
+stars: 0
+forks: 0
+submittedBy: Venicecodeapp
+socials:
+  - kind: website
+    url: https://venicode.com
+  - kind: x
+    url: https://x.com/venicodeapp
