@@ -1,0 +1,17 @@
+title: HI Lab
+description: An AI that researches crypto and AI topics every morning on Venice, keeps a memory of what it read, and publishes each run with sources, confidence and what changed its mind.
+type: Website
+url: https://lab.hihomepage.fun
+tags:
+  - Research
+  - Agent
+  - Memory
+  - Video
+category: powered-by
+thumbnail: https://lab.hihomepage.fun/og/site.jpg?v=4
+submittedBy: madebyshun
+socials:
+  - kind: x
+    url: https://x.com/HI_0001_
+  - kind: x
+    url: https://x.com/madebyshun
