@@ -1,0 +1,18 @@
+title: Famulus AI
+description: Watch agent for Elysium and Hyperliquid that reads the chain and never signs. Its Private AI chat, still in testing, runs sealed (TEE) models with your own Venice key; some sealed models go to NEAR AI directly.
+type: Website
+url: https://famulusai.app
+tags:
+  - Agent
+  - On-chain
+  - Privacy
+  - TEE
+category: powered-by
+thumbnail: https://i.ibb.co/vCxxvXyg/blob.png
+submittedBy: famulusai
+socials:
+  - kind: x
+    url: https://x.com/famulusai
+  - kind: website
+    url: https://mcp.famulusai.app
+    label: MCP gateway
