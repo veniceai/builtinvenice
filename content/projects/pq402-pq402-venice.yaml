@@ -1,0 +1,20 @@
+title: pq402-venice
+description: Lets an agent top up Venice with USDC on Solana within a set limit, then ask chat models. Blocks new payments while one is unclear. Beta and unaudited.
+type: GitHub Repo
+url: https://github.com/pq402/pq402-venice
+category: powered-by
+tags:
+  - Agent
+  - x402
+  - Solana
+owner: pq402
+repo: pq402-venice
+language: TypeScript
+submittedBy: pq402-core
+socials:
+  - kind: website
+    url: https://pq402.com
+  - kind: x
+    url: https://x.com/usepqpay
+  - kind: github
+    url: https://github.com/pq402/pq402
