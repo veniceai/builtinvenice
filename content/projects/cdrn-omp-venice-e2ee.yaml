@@ -1,0 +1,12 @@
+title: omp-venice-e2ee
+description: An independent plugin for Oh My Pi that encrypts chat messages, tool calls and tool results for Venice’s enclave-hosted E2EE models.
+type: GitHub Repo
+url: https://github.com/cdrn/omp-venice-e2ee
+tags: [Developer Tools, CLI, TEE, Privacy]
+category: ecosystem
+owner: cdrn
+repo: omp-venice-e2ee
+language: TypeScript
+stars: 0
+forks: 0
+submittedBy: cdrn
