@@ -1,0 +1,9 @@
+title: Connect Oh My Pi to Venice and run an encrypted tool call
+description: Install the community plugin, find Venice models that support sealed requests and test a read-only tool call on a disposable JavaScript file.
+url: https://github.com/cdrn/omp-venice-e2ee/blob/v0.2.0/guide.md
+author: cdrn
+authorUrl: https://github.com/cdrn
+difficulty: beginner
+readTime: 3 min
+tags: [CLI, Privacy, TEE]
+publishedAt: 2027-01-01
