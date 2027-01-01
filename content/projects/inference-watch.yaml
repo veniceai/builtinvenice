@@ -1,0 +1,17 @@
+title: Inference Watch
+description: Independent telemetry dashboard tracking Venice annualized fees, VVV/DIEM token claim, model catalogue, and live inference flows alongside 50+ peer decentralized AI networks.
+type: Website
+url: https://inference.watch/?p=venice
+tags:
+  - Analytics
+  - Dashboard
+  - Inference
+  - VVV
+category: ecosystem
+thumbnail: https://inference.watch/map/image?p=venice&card=spotlight
+submittedBy: theYahia
+socials:
+  - kind: x
+    url: https://x.com/TheTieTieTies
+  - kind: website
+    url: https://inference.watch
